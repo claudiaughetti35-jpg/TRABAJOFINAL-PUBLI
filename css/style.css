@@ -1,0 +1,121 @@
+.bg-sobremi {
+  background-color: #c1b1b3;
+  color: #ffffff;
+}
+/* SECCIÓN SOBRE MÍ */
+.sobre-mi {
+  background-color: #b9a8a9; /* tono lila del modelo */
+  color: #ffffff;
+}
+
+.sobre-mi .btn-outline-light {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.sobre-mi .btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #b9a8a9;
+}
+/* CONTACTAME */
+
+.contactame .btn-dark {
+  background-color: #212529;
+  border: none;
+  transition: 0.3s;
+}
+
+.contactame .btn-dark:hover {
+  background-color: #444;
+}
+/* FOOTER */
+.footer {
+  background-color: #5a6b7a; /* tono azul medio */
+  font-size: 0.95rem;
+  color: white;
+}
+
+.footer h5 {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.footer a:hover {
+  color: #d1b8c4; /* lila claro */
+  transition: 0.3s;
+}
+
+/* Franja inferior separada */
+.footer-bottom {
+  background-color: #2b3137; /* más oscuro */
+  color: #ccc;
+  padding: 10px 0;
+  font-size: 0.85rem;
+  width: 100%;
+  text-align: center;
+}
+/* TARJETAS */
+.card {
+  background-color: #ffffff;
+  border: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #2b2b2b;
+}
+/* PÁRRAFOS */
+p {
+  color: #f3f3f3;
+}
+/* TÍTULOS */
+h1,
+h2,
+h3 {
+  color: #ffffff;
+  font-weight: 700;
+}
+/* NAVBAR */
+.navbar {
+  background-color: #6b537a !important;
+}
+
+.navbar a.nav-link,
+.navbar-brand {
+  color: #ffffff !important;
+}
+
+.navbar a.nav-link:hover {
+  color: #d8c9d8 !important; /* tono más claro al pasar el mouse */
+}
+/* --- COLORES PRINCIPALES --- */
+body {
+  background-color: #ffffff;
+  color: #333;
+}
+/* === LÍNEAS Y ESTRELLAS === */
+.decoracion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 1rem 0;
+  color: #212529; /* color por defecto (texto oscuro) */
+}
+
+.decoracion .line {
+  height: 2px;
+  width: 80px;
+  background-color: currentColor; /* usa el color del texto */
+}
+
+.decoracion i {
+  font-size: 1rem;
+  color: currentColor;
+}
+
+/* En secciones con fondo lila */
+.bg-sobremi .decoracion,
+.sobre-mi .decoracion {
+  color: #ffffff; /* líneas y estrella blancas */
+}
